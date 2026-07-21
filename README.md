@@ -1,0 +1,2 @@
+# Hukumchand-
+brew install gh
